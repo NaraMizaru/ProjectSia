@@ -4,12 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - KasApp</title>
+    <title>Login - {{ $appSetting->app_name }}</title>
     <!-- Bootstrap 5.3 CSS CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <!-- Bootstrap Icons CDN -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    @if ($appSetting->googleFontUrl())
+        <link rel="stylesheet" href="{{ $appSetting->googleFontUrl() }}">
+    @endif
+    <style>
+        h1, h2, h3, h4, h5, h6 {
+            font-family: {!! $appSetting->fontCssFamily() !!};
+        }
+    </style>
 </head>
 
 <body class="bg-light d-flex align-items-center min-vh-100">
@@ -23,7 +31,7 @@
                         <div
                             class="col-lg-6 d-none d-lg-flex bg-dark text-white p-5 flex-column justify-content-between">
                             <div>
-                                <h3 class="fw-bold mb-0"><i class="bi bi-wallet2 text-success me-2"></i>KasApp</h3>
+                                <h3 class="fw-bold mb-0"><i class="bi bi-wallet2 text-success me-2"></i>{{ $appSetting->app_name }}</h3>
                             </div>
                             <div class="my-auto text-center py-5">
                                 <i class="bi bi-shield-lock display-1 text-success mb-4"></i>
@@ -32,7 +40,7 @@
                                     keuangan organisasi Anda secara transparan dan akurat.</p>
                             </div>
                             <div>
-                                <p class="small text-white-50 mb-0">&copy; 2026 KasApp. All rights reserved.</p>
+                                <p class="small text-white-50 mb-0">&copy; 2026 {{ $appSetting->app_name }}. All rights reserved.</p>
                             </div>
                         </div>
 

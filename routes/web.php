@@ -5,6 +5,7 @@ use App\Http\Controllers\BukuBesarController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\KasKeluarController;
 use App\Http\Controllers\KasMasukController;
+use App\Http\Controllers\SettingController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -50,5 +51,10 @@ Route::middleware('auth')->group(function () {
     Route::controller(BukuBesarController::class)->group(function () {
         Route::get('/buku-besar', 'index')->name('bukubesar.index');
         Route::get('/buku-besar/export-excel', 'exportExcel')->name('bukubesar.export.excel');
+    });
+
+    Route::controller(SettingController::class)->group(function () {
+        Route::get('/settings', 'index')->name('settings.index');
+        Route::put('/settings', 'update')->name('settings.update');
     });
 });
