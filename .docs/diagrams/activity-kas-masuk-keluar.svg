@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="880" viewBox="0 0 900 880">
+<rect width="900" height="880" fill="#ffffff"/>
+
+  <defs>
+    <style>
+      .title { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .subtitle { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #1e293b; }
+      .label { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .small { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #334155; }
+      .stereo { font: italic 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+<text x="450" y="34" text-anchor="middle" class="title">Activity Diagram — Tambah Kas Masuk &amp; Kas Keluar</text>
+<rect x="30" y="55" width="840" height="800" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+<rect x="30" y="55" width="420" height="38" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="450" y="55" width="420" height="38" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="450" y1="55" x2="450" y2="855" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,5"/>
+<text x="240" y="79" text-anchor="middle" class="subtitle">Pengguna / Admin</text>
+<text x="660" y="79" text-anchor="middle" class="subtitle">Sistem ProjectSia</text>
+<circle cx="240" cy="125" r="11" fill="#0f172a"/>
+<line x1="240" y1="136" x2="240" y2="165" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="115" y="167" width="250" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="240" y="186" text-anchor="middle" class="label">Buka Menu Kas Masuk / Keluar</text>
+<text x="240" y="203" text-anchor="middle" class="small">Klik Tambah Data</text>
+<path d="M 365 190 L 660 190 L 660 240" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="525" y="242" width="270" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="660" y="261" text-anchor="middle" class="label">Generate Nomor Referensi</text>
+<text x="660" y="278" text-anchor="middle" class="small">(KM-XXXX atau KK-XXXX)</text>
+<path d="M 525 265 L 240 265 L 240 315" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="110" y="317" width="260" height="50" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="240" y="338" text-anchor="middle" class="label">Isi Tanggal, Keterangan, Jumlah</text>
+<text x="240" y="355" text-anchor="middle" class="small">lalu klik Simpan</text>
+<path d="M 370 342 L 660 342 L 660 382" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polygon points="660,384 755,420 660,456 565,420" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8"/>
+<text x="660" y="417" text-anchor="middle" class="small">Validasi Input</text>
+<text x="660" y="432" text-anchor="middle" class="small">Lolos?</text>
+<path d="M 565 420 L 240 420 L 240 370" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="415" y="413" text-anchor="middle" class="small" fill="#dc2626">[Tidak Valid]</text>
+<line x1="660" y1="456" x2="660" y2="495" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="694" y="480" class="small">[Valid]</text>
+<rect x="525" y="497" width="270" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="660" y="516" text-anchor="middle" class="label">Mulai DB::transaction</text>
+<text x="660" y="533" text-anchor="middle" class="small">Simpan ke kas_masuks / kas_keluars</text>
+<line x1="660" y1="543" x2="660" y2="578" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="525" y="580" width="270" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="660" y="599" text-anchor="middle" class="label">Ambil Saldo Terakhir Buku Besar</text>
+<text x="660" y="616" text-anchor="middle" class="small">Hitung Saldo (+ Debit / - Kredit)</text>
+<line x1="660" y1="626" x2="660" y2="661" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="525" y="663" width="270" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="660" y="682" text-anchor="middle" class="label">Catat Otomatis ke buku_besars</text>
+<text x="660" y="699" text-anchor="middle" class="small">Commit Transaksi</text>
+<path d="M 525 686 L 240 686 L 240 740" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="115" y="742" width="250" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="240" y="770" text-anchor="middle" class="label">Lihat Daftar &amp; Pesan Sukses</text>
+<line x1="240" y1="788" x2="240" y2="816" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="240" cy="832" r="13" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="240" cy="832" r="8" fill="#0f172a"/>
+</svg>

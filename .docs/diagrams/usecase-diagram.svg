@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="710" viewBox="0 0 960 710">
+<rect width="960" height="710" fill="#ffffff"/>
+
+  <defs>
+    <style>
+      .title { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .subtitle { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #1e293b; }
+      .label { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .small { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #334155; }
+      .stereo { font: italic 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+<text x="480" y="38" text-anchor="middle" class="title">Use Case Diagram — ProjectSia (SIA Kas)</text>
+<rect x="270" y="65" width="640" height="610" rx="12" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+<text x="590" y="95" text-anchor="middle" class="subtitle">Sistem Informasi Akuntansi Kas (ProjectSia)</text>
+<g stroke="#0f172a" stroke-width="2.2" fill="none" stroke-linecap="round">
+  <circle cx="115" cy="330" r="22" fill="#e2e8f0"/>
+  <line x1="115" y1="352" x2="115" y2="415"/>
+  <line x1="78" y1="375" x2="152" y2="375"/>
+  <line x1="115" y1="415" x2="82" y2="462"/>
+  <line x1="115" y1="415" x2="148" y2="462"/>
+</g>
+<text x="115" y="488" text-anchor="middle" class="subtitle">Pengguna / Admin</text>
+<line x1="158" y1="382" x2="355" y2="145" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="500" cy="145" rx="145" ry="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="500" y="150" text-anchor="middle" class="label">UC-01: Login &amp; Logout</text>
+<line x1="158" y1="382" x2="355" y2="220" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="500" cy="220" rx="145" ry="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="500" y="225" text-anchor="middle" class="label">UC-02: Melihat Dashboard</text>
+<line x1="158" y1="382" x2="355" y2="295" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="500" cy="295" rx="145" ry="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="500" y="300" text-anchor="middle" class="label">UC-03: Kelola Kas Masuk</text>
+<line x1="158" y1="382" x2="355" y2="370" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="500" cy="370" rx="145" ry="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="500" y="375" text-anchor="middle" class="label">UC-04: Kelola Kas Keluar</text>
+<line x1="158" y1="382" x2="355" y2="455" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="500" cy="455" rx="145" ry="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="500" y="460" text-anchor="middle" class="label">UC-05: Lihat &amp; Filter Buku Besar</text>
+<line x1="158" y1="382" x2="355" y2="540" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="500" cy="540" rx="145" ry="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="500" y="545" text-anchor="middle" class="label">UC-06: Export Buku Besar (CSV)</text>
+<line x1="158" y1="382" x2="355" y2="620" stroke="#475569" stroke-width="1.6"/>
+<ellipse cx="500" cy="620" rx="145" ry="26" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="500" y="625" text-anchor="middle" class="label">UC-07: Kelola Pengaturan Aplikasi</text>
+<path d="M 645 295 C 760 295, 760 445, 648 450" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#open-arrow)"/>
+<text x="765" y="368" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<path d="M 645 370 C 720 370, 720 445, 648 455" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#open-arrow)"/>
+<text x="698" y="418" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<path d="M 645 540 C 735 540, 735 465, 648 462" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#open-arrow)"/>
+<text x="720" y="508" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="740" viewBox="0 0 900 740">
+<rect width="900" height="740" fill="#ffffff"/>
+
+  <defs>
+    <style>
+      .title { font: 700 20px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .subtitle { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #1e293b; }
+      .label { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+      .small { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #334155; }
+      .stereo { font: italic 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+<text x="450" y="34" text-anchor="middle" class="title">Activity Diagram — Kelola Pengaturan Aplikasi</text>
+<rect x="30" y="55" width="840" height="660" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+<rect x="30" y="55" width="420" height="38" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="450" y="55" width="420" height="38" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="450" y1="55" x2="450" y2="715" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,5"/>
+<text x="240" y="79" text-anchor="middle" class="subtitle">Pengguna / Admin</text>
+<text x="660" y="79" text-anchor="middle" class="subtitle">Sistem ProjectSia</text>
+<circle cx="240" cy="122" r="11" fill="#0f172a"/>
+<line x1="240" y1="133" x2="240" y2="160" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="120" y="162" width="240" height="44" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="240" y="189" text-anchor="middle" class="label">Buka Menu Pengaturan (/settings)</text>
+<path d="M 360 184 L 660 184 L 660 225" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="525" y="227" width="270" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="660" y="246" text-anchor="middle" class="label">Muat AppSetting::current()</text>
+<text x="660" y="263" text-anchor="middle" class="small">Daftar Font &amp; Preset Sidebar</text>
+<path d="M 525 250 L 240 250 L 240 298" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="110" y="300" width="260" height="48" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="240" y="320" text-anchor="middle" class="label">Ubah app_name, sidebar_color,</text>
+<text x="240" y="337" text-anchor="middle" class="small">dan font_accent lalu Simpan</text>
+<path d="M 370 324 L 660 324 L 660 364" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polygon points="660,367 755,402 660,437 565,402" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8"/>
+<text x="660" y="399" text-anchor="middle" class="small">Validasi Input</text>
+<text x="660" y="414" text-anchor="middle" class="small">(Hex &amp; Font)?</text>
+<path d="M 565 402 L 240 402 L 240 350" fill="none" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="415" y="394" text-anchor="middle" class="small" fill="#dc2626">[Tidak Valid]</text>
+<line x1="660" y1="437" x2="660" y2="475" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="694" y="460" class="small">[Valid]</text>
+<rect x="525" y="477" width="270" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="660" y="505" text-anchor="middle" class="label">Simpan ke Tabel app_settings</text>
+<line x1="660" y1="523" x2="660" y2="555" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="525" y="557" width="270" height="46" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="660" y="576" text-anchor="middle" class="label">AppSetting::clearCache()</text>
+<text x="660" y="593" text-anchor="middle" class="small">Redirect ke /settings + Sukses</text>
+<path d="M 525 580 L 240 580 L 240 625" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="115" y="626" width="250" height="44" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="240" y="653" text-anchor="middle" class="label">Tampilan Baru &amp; Pesan Sukses</text>
+<line x1="240" y1="670" x2="240" y2="692" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="240" cy="706" r="13" fill="none" stroke="#0f172a" stroke-width="2"/>
+<circle cx="240" cy="706" r="8" fill="#0f172a"/>
+</svg>
