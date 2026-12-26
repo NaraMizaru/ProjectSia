@@ -1,38 +1,35 @@
 @extends('layout.app')
-@section('content')
-    <div class="container">
-        <div class="card">
-            <div class="card-header">
-                <h1>Edit Kas Masuk</h1>
-            </div>
-            <div class="card-body">
-                <form action="{{ route('kasmasuk.update', $kasMasuk->id) }}" method="POST">
-                    @method('PUT')
-                    @csrf
-                    <div class="mb-3">
-                        <label for="nomor_referensi" class="form-label">No. Referensi</label>
-                        <input type="text" class="form-control" id="nomor_referensi" name="nomor_referensi"
-                            value="{{ $kasMasuk->nomor_referensi }}" readonly>
-                    </div>
-                    <div class="mb-3">
-                        <label for="tanggal" class="form-label">Tanggal</label>
-                        <input type="date" class="form-control" id="tanggal" name="tanggal"
-                            value="{{ $kasMasuk->tanggal }}" required>
-                    </div>
-                    <div class="mb-3">
-                        <label for="jumlah" class="form-label">Jumlah</label>
-                        <input type="number" class="form-control" id="jumlah" name="jumlah"
-                            value="{{ $kasMasuk->jumlah }}" required>
-                    </div>
-                    <div class="mb-3">
-                        <label for="keterangan" class="form-label">Keterangan</label>
-                        <textarea class="form-control" id="keterangan" name="keterangan" rows="3">{{ $kasMasuk->keterangan }}</textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Simpan</button>
-                    <a href="{{ route('kasmasuk.index') }}" class="btn btn-secondary">Kembali</a>
-                </form>
-            </div>
-        </div>
 
+@section('content')
+    <div class="max-w-xl mx-auto bg-white rounded-2xl p-6 border border-cahaya-200 shadow-sm">
+        <h1 class="text-xl font-extrabold text-cahaya-900 mb-4">Edit Kas Masuk</h1>
+        <form action="{{ route('kasmasuk.update', $kasMasuk->id) }}" method="POST" class="space-y-4">
+            @method('PUT')
+            @csrf
+            <div>
+                <label for="nomor_referensi" class="block text-xs font-bold text-cahaya-800 mb-1">No. Referensi</label>
+                <input type="text" id="nomor_referensi" name="nomor_referensi" value="{{ $kasMasuk->nomor_referensi }}" readonly
+                    class="w-full px-3.5 py-2 text-xs bg-cahaya-100 border border-cahaya-200 rounded-xl font-mono">
+            </div>
+            <div>
+                <label for="tanggal" class="block text-xs font-bold text-cahaya-800 mb-1">Tanggal</label>
+                <input type="date" id="tanggal" name="tanggal" value="{{ $kasMasuk->tanggal }}" required
+                    class="w-full px-3.5 py-2 text-xs bg-cream border border-cahaya-200 rounded-xl">
+            </div>
+            <div>
+                <label for="jumlah" class="block text-xs font-bold text-cahaya-800 mb-1">Jumlah (Rp)</label>
+                <input type="number" id="jumlah" name="jumlah" value="{{ $kasMasuk->jumlah }}" required
+                    class="w-full px-3.5 py-2 text-xs bg-cream border border-cahaya-200 rounded-xl font-mono">
+            </div>
+            <div>
+                <label for="keterangan" class="block text-xs font-bold text-cahaya-800 mb-1">Keterangan</label>
+                <textarea id="keterangan" name="keterangan" rows="3"
+                    class="w-full px-3.5 py-2 text-xs bg-cream border border-cahaya-200 rounded-xl">{{ $kasMasuk->keterangan }}</textarea>
+            </div>
+            <div class="flex justify-end gap-2 pt-2">
+                <a href="{{ route('kasmasuk.index') }}" class="px-4 py-2 rounded-xl border border-cahaya-200 text-xs font-semibold text-cahaya-700">Kembali</a>
+                <button type="submit" class="px-5 py-2 rounded-xl bg-cahaya-800 hover:bg-cahaya-900 text-white text-xs font-semibold">Simpan</button>
+            </div>
+        </form>
     </div>
 @endsection
